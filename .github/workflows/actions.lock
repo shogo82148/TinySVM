@@ -14,7 +14,7 @@ workflows:
         - 'actions/setup-python@v7.1.0'
     '.github/workflows/test-ruby.yml':
         - 'actions/checkout@v7.0.1'
-        - 'ruby/setup-ruby@v1.346.0'
+        - 'ruby/setup-ruby@v1.348.0'
     '.github/workflows/test.yml':
         - 'actions/checkout@v7.0.1'
 dependencies:
@@ -33,9 +33,9 @@ dependencies:
         commit: 'sha1-6d4fd22b20465ccc0f7354476588e8df7c9ca0e0'
         owner_id: 44036562
         repo_id: 192625525
-    'ruby/setup-ruby@v1.346.0':
-        ref: 'v1.346.0'
-        commit: 'sha1-13841a643d859a0b8166ebb0211afbf488121be4'
+    'ruby/setup-ruby@v1.348.0':
+        ref: 'v1.348.0'
+        commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
     'shogo82148/actions-setup-perl@v1.44.4':
