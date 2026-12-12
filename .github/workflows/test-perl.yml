@@ -38,7 +38,7 @@ jobs:
             sudo ldconfig
           fi
       - name: setup perl ${{ matrix.perl }}
-        uses: shogo82148/actions-setup-perl@v1.44.4
+        uses: shogo82148/actions-setup-perl@v1.44.6
         with:
           perl-version: ${{ matrix.perl }}
       - run: perl -V

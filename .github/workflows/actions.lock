@@ -8,7 +8,7 @@ workflows:
         - 'actions/setup-java@v6.3.0'
     '.github/workflows/test-perl.yml':
         - 'actions/checkout@v7.0.1'
-        - 'shogo82148/actions-setup-perl@v1.44.4'
+        - 'shogo82148/actions-setup-perl@v1.44.6'
     '.github/workflows/test-python.yml':
         - 'actions/checkout@v7.0.1'
         - 'actions/setup-python@v7.1.0'
@@ -38,8 +38,8 @@ dependencies:
         commit: 'sha1-7eaac3fe3108dfb746bef3a3c1a21344d57923c7'
         owner_id: 210414
         repo_id: 231208785
-    'shogo82148/actions-setup-perl@v1.44.4':
-        ref: 'v1.44.4'
-        commit: 'sha1-3b59bd33efdae98406a9bc4b75a4aa041e11993a'
+    'shogo82148/actions-setup-perl@v1.44.6':
+        ref: 'v1.44.6'
+        commit: 'sha1-5ea674d4659deeadfc66a192e90a239404c012f2'
         owner_id: 1157344
         repo_id: 205511355
